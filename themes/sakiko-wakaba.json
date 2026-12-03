@@ -12,10 +12,16 @@
             "#8FCEB3"
         ],
         "ANDROID_NAVIGATION_BAR_BACKGROUND": [
-            "#11111B"
+            "#100F25"
+        ],
+        "APP_FRAME_BORDER": [
+            "#9092C82E"
         ],
         "BACKGROUND_BRAND": [
             "#59598D"
+        ],
+        "BACKGROUND_CODE": [
+            "#7171B62E"
         ],
         "BACKGROUND_FEEDBACK_NOTIFICATION": [
             "#9D314E"
@@ -35,11 +41,35 @@
         "BORDER_FOCUS": [
             "#8688C3"
         ],
+        "BORDER_SUBTLE": [
+            "#9092C82E"
+        ],
         "BUTTON_DANGER_BACKGROUND_DISABLED": [
             "#9D314E"
         ],
         "BUTTON_OUTLINE_BRAND_BACKGROUND_HOVER": [
             "#59598D"
+        ],
+        "CARD_BORDER_DEFAULT": [
+            "#9092C82E"
+        ],
+        "CHANNELS_DEFAULT": [
+            "#95BDAC"
+        ],
+        "CHANNEL_ICON": [
+            "#95BDAC"
+        ],
+        "CHAT_BORDER": [
+            "#9092C82E"
+        ],
+        "CHAT_INPUT_ACTION_BUTTON_ICON_DEFAULT_TINT": [
+            "#95BDAC"
+        ],
+        "CHAT_INPUT_ACTION_ICON_ACTIVE_TINT": [
+            "#8FCEB3"
+        ],
+        "CHAT_INPUT_ICON_DEFAULT_TINT": [
+            "#95BDAC"
         ],
         "CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND": [
             "#59598D"
@@ -65,11 +95,14 @@
         "CONTROL_PRIMARY_BACKGROUND_DEFAULT": [
             "#59598D"
         ],
+        "GUILD_FOLDER_BACKGROUND": [
+            "#7171B638"
+        ],
         "ICON_BRAND": [
             "#B0B2E7"
         ],
         "ICON_MUTED": [
-            "#9AAAA3"
+            "#8FAEA0"
         ],
         "ICON_STATUS_IDLE": [
             "#E5B65C"
@@ -78,16 +111,31 @@
             "#8688C3"
         ],
         "INPUT_TEXT_DEFAULT": [
-            "#D9EBE2"
+            "#C6EFDD"
         ],
         "INPUT_TEXT_ERROR_DEFAULT": [
-            "#D9EBE2"
+            "#C6EFDD"
         ],
         "INTERACTIVE_ACCENT_BACKGROUND_ACTIVE": [
             "#42436A"
         ],
         "INTERACTIVE_ACCENT_BACKGROUND_SELECTED": [
             "#59598D"
+        ],
+        "INTERACTIVE_BACKGROUND_ACTIVE": [
+            "#7171B638"
+        ],
+        "INTERACTIVE_BACKGROUND_HOVER": [
+            "#7171B624"
+        ],
+        "INTERACTIVE_BACKGROUND_SELECTED": [
+            "#7171B64C"
+        ],
+        "INTERACTIVE_ICON_DEFAULT": [
+            "#95BDAC"
+        ],
+        "INTERACTIVE_TEXT_DEFAULT": [
+            "#95BDAC"
         ],
         "KEYWORD_HIGHLIGHT_BACKGROUND": [
             "#8FCEB32E"
@@ -98,35 +146,62 @@
         "MENTION_FOREGROUND": [
             "#C6C8E4"
         ],
+        "MESSAGE_BACKGROUND_HOVER": [
+            "#7171B624"
+        ],
         "MESSAGE_MENTIONED_BACKGROUND_DEFAULT": [
-            "#E5B65C1A"
+            "#E5B65C29"
         ],
         "MESSAGE_MENTIONED_BACKGROUND_HOVER": [
-            "#E5B65C24"
+            "#E5B65C33"
+        ],
+        "MOBILE_CHANNEL_ITEM_BACKGROUND_SELECTED": [
+            "#7171B64C"
         ],
         "MOBILE_CHATINPUT_BACKGROUND_ACTIVE": [
-            "#262735F5"
+            "#252541F5"
         ],
         "MOBILE_CHATINPUT_BACKGROUND_DEFAULT": [
-            "#222331F0"
+            "#21213DF0"
+        ],
+        "MOBILE_CHATINPUT_BORDER_ACTIVE": [
+            "#8FCEB373"
+        ],
+        "MOBILE_CHATINPUT_BORDER_DEFAULT": [
+            "#8FCEB338"
         ],
         "MOBILE_CHAT_NEW_MESSAGE_TEXT": [
             "#EA9FAC"
         ],
+        "MOBILE_COMMAND_BAR_BACKGROUND": [
+            "#1D1C3C"
+        ],
+        "MOBILE_GUILDBAR_ICON_BACKGROUND_DEFAULT": [
+            "#7171B638"
+        ],
+        "MOBILE_GUILDBAR_ICON_DEFAULT": [
+            "#8FB7A5"
+        ],
         "MOBILE_HEADER_BORDER": [
-            "#9092C833"
+            "#9092C873"
+        ],
+        "MOBILE_HEADER_ICON_DEFAULT": [
+            "#E0EBFF"
         ],
         "MOBILE_TEXT_HEADING_PRIMARY": [
-            "#E5EEFF"
+            "#E0EBFF"
         ],
         "MOBILE_TYPING_INDICATOR_BACKGROUND_DEFAULT": [
-            "#191926EB"
+            "#171732EB"
         ],
         "MOBILE_UNREADBAR_TEXT_DEFAULT": [
             "#B0B2E7"
         ],
         "MOBILE_VOICE_MESSAGE_RECORDING_LOCK_BACKGROUND_ACTIVE": [
             "#59598D"
+        ],
+        "NAVIGATOR_HEADER_TINT": [
+            "#E0EBFF"
         ],
         "POLLS_VICTOR_FILL": [
             "#8FCEB338"
@@ -147,13 +222,13 @@
             "#C6C8E4"
         ],
         "REDESIGN_BUTTON_TERTIARY_TEXT": [
-            "#D9EBE2"
+            "#C6EFDD"
         ],
         "REDESIGN_CHANNEL_NAME_MUTED_TEXT": [
-            "#9AAAA3"
+            "#8FAEA0"
         ],
         "REDESIGN_CHANNEL_NAME_TEXT": [
-            "#E5EEFF"
+            "#E0EBFF"
         ],
         "REDESIGN_INPUT_CONTROL_SELECTED": [
             "#337159"
@@ -161,23 +236,41 @@
         "SLIDER_INDICATOR_BACKGROUND": [
             "#8FCEB3"
         ],
+        "SPINE_DEFAULT": [
+            "#9092C88C"
+        ],
+        "STANDALONE_CHANNEL_HEADER_BORDER": [
+            "#9092C873"
+        ],
+        "SWITCH_BACKGROUND_DEFAULT": [
+            "#9092C84C"
+        ],
         "SWITCH_BACKGROUND_SELECTED_DEFAULT": [
             "#337159"
+        ],
+        "SWITCH_BORDER_DEFAULT": [
+            "#9092C873"
         ],
         "SWITCH_THUMB_ICON_ACTIVE": [
             "#337159"
         ],
+        "TAB_BAR_BACKGROUND": [
+            "#1D1C3C"
+        ],
+        "TAB_LABEL_TEXT_DEFAULT": [
+            "#8FB7A5"
+        ],
         "TAB_LABEL_TEXT_FOCUSED": [
-            "#E5EEFF"
+            "#E0EBFF"
         ],
         "TEXT_BRAND": [
             "#B0B2E7"
         ],
         "TEXT_CODE": [
-            "#DCE4D9"
+            "#B3E5CF"
         ],
         "TEXT_DEFAULT": [
-            "#D9EBE2"
+            "#C6EFDD"
         ],
         "TEXT_FEEDBACK_CRITICAL": [
             "#EA9FAC"
@@ -192,7 +285,7 @@
             "#98B8EE"
         ],
         "TEXT_MUTED": [
-            "#9AAAA3"
+            "#8FAEA0"
         ],
         "TEXT_STATUS_DND": [
             "#EA9FAC"
@@ -204,7 +297,7 @@
             "#8FCEB3"
         ],
         "TEXT_STRONG": [
-            "#E5EEFF"
+            "#E0EBFF"
         ],
         "TEXT_VOICE_CONNECTED": [
             "#8FCEB3"
@@ -214,6 +307,9 @@
         ],
         "TEXT_VOICE_SPEAKING": [
             "#8FCEB3"
+        ],
+        "THREAD_CHANNEL_SPINE": [
+            "#9092C88C"
         ],
         "TOGGLEBUTTON_BACKGROUND_SELECTED": [
             "#8FCEB329"
@@ -225,7 +321,7 @@
             "#8688C3"
         ],
         "USER_PROFILE_ABOUT_ME_HEADING_TEXT": [
-            "#E5EEFF"
+            "#E0EBFF"
         ]
     },
     "rawColors": {
@@ -608,130 +704,130 @@
         "GREEN_NEW_98": "#02150D",
         "GREEN_NEW_99": "#02120B",
         "NEUTRAL_1": "#FFFFFF",
-        "NEUTRAL_10": "#D1E1D9",
+        "NEUTRAL_10": "#C5E5D7",
         "NEUTRAL_100": "#000000",
-        "NEUTRAL_11": "#CEDED6",
-        "NEUTRAL_12": "#CADAD2",
-        "NEUTRAL_13": "#C6D6CF",
-        "NEUTRAL_14": "#C2D2CB",
-        "NEUTRAL_15": "#BFCFC7",
-        "NEUTRAL_16": "#BBCBC3",
-        "NEUTRAL_17": "#B7C7C0",
-        "NEUTRAL_18": "#B3C3BC",
-        "NEUTRAL_19": "#B0C0B8",
+        "NEUTRAL_11": "#C1E2D3",
+        "NEUTRAL_12": "#BEDECF",
+        "NEUTRAL_13": "#BADACC",
+        "NEUTRAL_14": "#B6D6C8",
+        "NEUTRAL_15": "#B3D3C4",
+        "NEUTRAL_16": "#AFCFC0",
+        "NEUTRAL_17": "#ABCBBD",
+        "NEUTRAL_18": "#A7C7B9",
+        "NEUTRAL_19": "#A4C4B6",
         "NEUTRAL_2": "#F1FFF9",
-        "NEUTRAL_20": "#ACBCB4",
-        "NEUTRAL_21": "#A9B8B1",
-        "NEUTRAL_22": "#A5B5AE",
-        "NEUTRAL_23": "#A1B1AA",
-        "NEUTRAL_24": "#9EADA6",
-        "NEUTRAL_25": "#9AAAA3",
-        "NEUTRAL_26": "#97A69F",
-        "NEUTRAL_27": "#94A39C",
-        "NEUTRAL_28": "#909F98",
-        "NEUTRAL_29": "#8D9C95",
-        "NEUTRAL_3": "#EBFCF4",
-        "NEUTRAL_30": "#8C9792",
-        "NEUTRAL_31": "#89948F",
-        "NEUTRAL_32": "#84908C",
-        "NEUTRAL_33": "#818D8A",
-        "NEUTRAL_34": "#7D8986",
-        "NEUTRAL_35": "#798684",
-        "NEUTRAL_36": "#758281",
-        "NEUTRAL_37": "#727F7E",
-        "NEUTRAL_38": "#6E7B7B",
-        "NEUTRAL_39": "#6B7878",
-        "NEUTRAL_4": "#E7F8F0",
-        "NEUTRAL_40": "#687576",
-        "NEUTRAL_41": "#647073",
-        "NEUTRAL_42": "#616D70",
-        "NEUTRAL_43": "#5E6A6E",
-        "NEUTRAL_44": "#5A666A",
-        "NEUTRAL_45": "#586368",
-        "NEUTRAL_46": "#556065",
-        "NEUTRAL_47": "#525D63",
-        "NEUTRAL_48": "#4E595F",
-        "NEUTRAL_49": "#4C555C",
-        "NEUTRAL_5": "#E4F4EC",
-        "NEUTRAL_50": "#49525A",
-        "NEUTRAL_51": "#45505C",
-        "NEUTRAL_52": "#444F5B",
-        "NEUTRAL_53": "#434D59",
-        "NEUTRAL_54": "#434B59",
-        "NEUTRAL_55": "#424957",
-        "NEUTRAL_56": "#414856",
-        "NEUTRAL_57": "#404554",
-        "NEUTRAL_58": "#404352",
-        "NEUTRAL_59": "#3F4251",
-        "NEUTRAL_6": "#E0F1E9",
-        "NEUTRAL_60": "#3E3F4E",
-        "NEUTRAL_61": "#3D3E4D",
-        "NEUTRAL_62": "#3B3C4B",
-        "NEUTRAL_63": "#3A3B4A",
-        "NEUTRAL_64": "#383948",
-        "NEUTRAL_65": "#373847",
-        "NEUTRAL_66": "#353645",
-        "NEUTRAL_67": "#343544",
-        "NEUTRAL_68": "#323342",
-        "NEUTRAL_69": "#313241",
-        "NEUTRAL_7": "#DDEDE5",
-        "NEUTRAL_70": "#2F303F",
-        "NEUTRAL_71": "#2E2F3D",
-        "NEUTRAL_72": "#2C2D3C",
-        "NEUTRAL_73": "#2B2C3A",
-        "NEUTRAL_74": "#2A2A39",
-        "NEUTRAL_75": "#282937",
-        "NEUTRAL_76": "#262735",
-        "NEUTRAL_77": "#252634",
-        "NEUTRAL_78": "#242533",
-        "NEUTRAL_79": "#222331",
-        "NEUTRAL_8": "#D9E9E1",
-        "NEUTRAL_80": "#212230",
-        "NEUTRAL_81": "#1F202E",
-        "NEUTRAL_82": "#1E1F2D",
-        "NEUTRAL_83": "#1D1E2B",
-        "NEUTRAL_84": "#1B1C2A",
-        "NEUTRAL_85": "#1A1B28",
-        "NEUTRAL_86": "#191926",
-        "NEUTRAL_87": "#171825",
-        "NEUTRAL_88": "#161724",
-        "NEUTRAL_89": "#141522",
-        "NEUTRAL_9": "#D5E5DD",
-        "NEUTRAL_90": "#14141F",
-        "NEUTRAL_91": "#12131D",
-        "NEUTRAL_92": "#11111B",
-        "NEUTRAL_93": "#0F0F19",
-        "NEUTRAL_94": "#0D0D17",
-        "NEUTRAL_95": "#0B0B15",
-        "NEUTRAL_96": "#090913",
-        "NEUTRAL_97": "#06060F",
-        "NEUTRAL_98": "#04040C",
-        "NEUTRAL_99": "#020206",
-        "OPACITY_1": "#9596AB05",
-        "OPACITY_12": "#9596AB1F",
-        "OPACITY_16": "#9596AB29",
-        "OPACITY_20": "#9596AB33",
-        "OPACITY_24": "#9596AB3D",
-        "OPACITY_28": "#9596AB47",
-        "OPACITY_32": "#9596AB52",
-        "OPACITY_36": "#9596AB5C",
-        "OPACITY_4": "#9596AB0A",
-        "OPACITY_40": "#9596AB66",
-        "OPACITY_44": "#9596AB70",
-        "OPACITY_48": "#9596AB7A",
-        "OPACITY_52": "#9596AB85",
-        "OPACITY_56": "#9596AB8F",
-        "OPACITY_60": "#9596AB99",
-        "OPACITY_64": "#9596ABA3",
-        "OPACITY_68": "#9596ABAD",
-        "OPACITY_72": "#9596ABB8",
-        "OPACITY_76": "#9596ABC2",
-        "OPACITY_8": "#9596AB14",
-        "OPACITY_80": "#9596ABCC",
-        "OPACITY_84": "#9596ABD6",
-        "OPACITY_88": "#9596ABE0",
-        "OPACITY_92": "#9596ABEB",
-        "OPACITY_96": "#9596ABF5",
+        "NEUTRAL_20": "#A0C0B2",
+        "NEUTRAL_21": "#9DBCAE",
+        "NEUTRAL_22": "#99B9AB",
+        "NEUTRAL_23": "#95B5A7",
+        "NEUTRAL_24": "#92B1A3",
+        "NEUTRAL_25": "#8FAEA0",
+        "NEUTRAL_26": "#8BAA9C",
+        "NEUTRAL_27": "#88A799",
+        "NEUTRAL_28": "#84A395",
+        "NEUTRAL_29": "#81A092",
+        "NEUTRAL_3": "#E3FFF2",
+        "NEUTRAL_30": "#839A8F",
+        "NEUTRAL_31": "#7F978E",
+        "NEUTRAL_32": "#7A938B",
+        "NEUTRAL_33": "#76908A",
+        "NEUTRAL_34": "#728C87",
+        "NEUTRAL_35": "#6E8985",
+        "NEUTRAL_36": "#6A8583",
+        "NEUTRAL_37": "#668281",
+        "NEUTRAL_38": "#627E7E",
+        "NEUTRAL_39": "#5F7B7D",
+        "NEUTRAL_4": "#DBFCED",
+        "NEUTRAL_40": "#5B787B",
+        "NEUTRAL_41": "#577378",
+        "NEUTRAL_42": "#557076",
+        "NEUTRAL_43": "#526D74",
+        "NEUTRAL_44": "#4E6972",
+        "NEUTRAL_45": "#4C6570",
+        "NEUTRAL_46": "#49626E",
+        "NEUTRAL_47": "#475F6B",
+        "NEUTRAL_48": "#445A68",
+        "NEUTRAL_49": "#425766",
+        "NEUTRAL_5": "#D7F9E9",
+        "NEUTRAL_50": "#405364",
+        "NEUTRAL_51": "#395168",
+        "NEUTRAL_52": "#3A5068",
+        "NEUTRAL_53": "#3A4D67",
+        "NEUTRAL_54": "#3B4B66",
+        "NEUTRAL_55": "#3A4964",
+        "NEUTRAL_56": "#3B4763",
+        "NEUTRAL_57": "#3B4461",
+        "NEUTRAL_58": "#3C4260",
+        "NEUTRAL_59": "#3C405E",
+        "NEUTRAL_6": "#D4F5E6",
+        "NEUTRAL_60": "#3C3D5C",
+        "NEUTRAL_61": "#3B3C5A",
+        "NEUTRAL_62": "#393A58",
+        "NEUTRAL_63": "#383957",
+        "NEUTRAL_64": "#363755",
+        "NEUTRAL_65": "#353654",
+        "NEUTRAL_66": "#333452",
+        "NEUTRAL_67": "#323351",
+        "NEUTRAL_68": "#31314F",
+        "NEUTRAL_69": "#2F304D",
+        "NEUTRAL_7": "#D0F1E2",
+        "NEUTRAL_70": "#2E2E4B",
+        "NEUTRAL_71": "#2C2D4A",
+        "NEUTRAL_72": "#2B2B48",
+        "NEUTRAL_73": "#292A47",
+        "NEUTRAL_74": "#282845",
+        "NEUTRAL_75": "#272743",
+        "NEUTRAL_76": "#252541",
+        "NEUTRAL_77": "#242440",
+        "NEUTRAL_78": "#23233F",
+        "NEUTRAL_79": "#21213D",
+        "NEUTRAL_8": "#CCEDDE",
+        "NEUTRAL_80": "#201F3B",
+        "NEUTRAL_81": "#1E1E3A",
+        "NEUTRAL_82": "#1D1D38",
+        "NEUTRAL_83": "#1C1B37",
+        "NEUTRAL_84": "#1A1A35",
+        "NEUTRAL_85": "#191833",
+        "NEUTRAL_86": "#171732",
+        "NEUTRAL_87": "#161530",
+        "NEUTRAL_88": "#15142F",
+        "NEUTRAL_89": "#13122D",
+        "NEUTRAL_9": "#C9E9DA",
+        "NEUTRAL_90": "#131229",
+        "NEUTRAL_91": "#111127",
+        "NEUTRAL_92": "#100F25",
+        "NEUTRAL_93": "#0E0D23",
+        "NEUTRAL_94": "#0C0B20",
+        "NEUTRAL_95": "#0A091E",
+        "NEUTRAL_96": "#08071C",
+        "NEUTRAL_97": "#060418",
+        "NEUTRAL_98": "#040315",
+        "NEUTRAL_99": "#02000E",
+        "OPACITY_1": "#9193C305",
+        "OPACITY_12": "#9193C31F",
+        "OPACITY_16": "#9193C329",
+        "OPACITY_20": "#9193C333",
+        "OPACITY_24": "#9193C33D",
+        "OPACITY_28": "#9193C347",
+        "OPACITY_32": "#9193C352",
+        "OPACITY_36": "#9193C35C",
+        "OPACITY_4": "#9193C30A",
+        "OPACITY_40": "#9193C366",
+        "OPACITY_44": "#9193C370",
+        "OPACITY_48": "#9193C37A",
+        "OPACITY_52": "#9193C385",
+        "OPACITY_56": "#9193C38F",
+        "OPACITY_60": "#9193C399",
+        "OPACITY_64": "#9193C3A3",
+        "OPACITY_68": "#9193C3AD",
+        "OPACITY_72": "#9193C3B8",
+        "OPACITY_76": "#9193C3C2",
+        "OPACITY_8": "#9193C314",
+        "OPACITY_80": "#9193C3CC",
+        "OPACITY_84": "#9193C3D6",
+        "OPACITY_88": "#9193C3E0",
+        "OPACITY_92": "#9193C3EB",
+        "OPACITY_96": "#9193C3F5",
         "OPACITY_BLACK_1": "#06060C05",
         "OPACITY_BLACK_12": "#06060C1F",
         "OPACITY_BLACK_16": "#06060C29",
@@ -908,60 +1004,60 @@
         "OPACITY_YELLOW_92": "#E5B65CEB",
         "OPACITY_YELLOW_96": "#E5B65CF5",
         "PINK_51": "#F2A7B6",
-        "PLUM_0": "#EDFEF6",
-        "PLUM_1": "#E7F8F0",
-        "PLUM_10": "#76898D",
-        "PLUM_11": "#62737A",
-        "PLUM_12": "#52616A",
-        "PLUM_13": "#46525D",
-        "PLUM_14": "#3C4451",
-        "PLUM_15": "#353A48",
-        "PLUM_16": "#313140",
-        "PLUM_17": "#2B2C3B",
-        "PLUM_18": "#262634",
-        "PLUM_19": "#20212F",
-        "PLUM_2": "#E1F2EA",
-        "PLUM_20": "#1B1C29",
-        "PLUM_21": "#181825",
-        "PLUM_22": "#151522",
-        "PLUM_23": "#12121F",
-        "PLUM_24": "#0E0F1B",
-        "PLUM_25": "#0B0B17",
-        "PLUM_26": "#070713",
-        "PLUM_3": "#DAEAE2",
-        "PLUM_4": "#D3E3DB",
-        "PLUM_5": "#C9DAD2",
-        "PLUM_6": "#BDCDC5",
-        "PLUM_7": "#ADBFBA",
-        "PLUM_8": "#9CAFAD",
-        "PLUM_9": "#899C9D",
-        "PRIMARY_100": "#EDFEF6",
-        "PRIMARY_130": "#E7F8F0",
-        "PRIMARY_160": "#E1F1EA",
-        "PRIMARY_200": "#D9E9E2",
-        "PRIMARY_230": "#D2E2DB",
-        "PRIMARY_260": "#C9D9D2",
-        "PRIMARY_300": "#BDCDC5",
-        "PRIMARY_330": "#AEBEB7",
-        "PRIMARY_345": "#9FAFA8",
-        "PRIMARY_360": "#8F9E97",
-        "PRIMARY_400": "#798881",
-        "PRIMARY_430": "#65736D",
-        "PRIMARY_460": "#54625C",
-        "PRIMARY_500": "#4E4F5F",
-        "PRIMARY_530": "#414251",
-        "PRIMARY_560": "#383948",
-        "PRIMARY_600": "#313240",
-        "PRIMARY_630": "#2B2C3A",
-        "PRIMARY_645": "#282937",
-        "PRIMARY_660": "#222331",
-        "PRIMARY_700": "#1D1E2B",
-        "PRIMARY_730": "#191A27",
-        "PRIMARY_760": "#151623",
-        "PRIMARY_800": "#10111D",
-        "PRIMARY_830": "#0A0B17",
-        "PRIMARY_860": "#050510",
-        "PRIMARY_900": "#020108",
+        "PLUM_0": "#EBFFF5",
+        "PLUM_1": "#DBFCED",
+        "PLUM_10": "#658C95",
+        "PLUM_11": "#527684",
+        "PLUM_12": "#446376",
+        "PLUM_13": "#3B536A",
+        "PLUM_14": "#34445E",
+        "PLUM_15": "#313955",
+        "PLUM_16": "#2F2F4D",
+        "PLUM_17": "#2A2A47",
+        "PLUM_18": "#242440",
+        "PLUM_19": "#1F1F3B",
+        "PLUM_2": "#D5F6E7",
+        "PLUM_20": "#1A1A35",
+        "PLUM_21": "#161530",
+        "PLUM_22": "#14132D",
+        "PLUM_23": "#110F2A",
+        "PLUM_24": "#0E0C26",
+        "PLUM_25": "#0A0821",
+        "PLUM_26": "#07041C",
+        "PLUM_3": "#CDEEDF",
+        "PLUM_4": "#C6E7D8",
+        "PLUM_5": "#BDDECF",
+        "PLUM_6": "#B1D1C3",
+        "PLUM_7": "#9FC4BA",
+        "PLUM_8": "#8DB4B0",
+        "PLUM_9": "#78A0A3",
+        "PRIMARY_100": "#EBFFF5",
+        "PRIMARY_130": "#DBFCED",
+        "PRIMARY_160": "#D5F6E7",
+        "PRIMARY_200": "#CDEEDF",
+        "PRIMARY_230": "#C6E7D8",
+        "PRIMARY_260": "#BDDECF",
+        "PRIMARY_300": "#B1D1C3",
+        "PRIMARY_330": "#A2C2B4",
+        "PRIMARY_345": "#93B3A5",
+        "PRIMARY_360": "#84A395",
+        "PRIMARY_400": "#6E8C7F",
+        "PRIMARY_430": "#5A776A",
+        "PRIMARY_460": "#496659",
+        "PRIMARY_500": "#4C4D6B",
+        "PRIMARY_530": "#3F405D",
+        "PRIMARY_560": "#363754",
+        "PRIMARY_600": "#2F304C",
+        "PRIMARY_630": "#292A45",
+        "PRIMARY_645": "#262742",
+        "PRIMARY_660": "#21213C",
+        "PRIMARY_700": "#1C1C36",
+        "PRIMARY_730": "#181732",
+        "PRIMARY_760": "#14132D",
+        "PRIMARY_800": "#0F0E27",
+        "PRIMARY_830": "#0A0820",
+        "PRIMARY_860": "#050318",
+        "PRIMARY_900": "#02000F",
         "RED_100": "#FDF8F9",
         "RED_130": "#FDF4F5",
         "RED_160": "#FCEBED",
@@ -1217,9 +1313,9 @@
         "YELLOW_NEW_99": "#150C00"
     },
     "background": {
-        "url": "https://raw.githubusercontent.com/fluffyloopy/revenge-mvlice/main/themes/backgrounds/sakiko-wakaba.jpg",
+        "url": "https://raw.githubusercontent.com/fluffyloopy/revenge-mvlice/main/themes/backgrounds/sakiko-wakaba.jpg?v=2",
         "blur": 0,
-        "alpha": 0.15
+        "alpha": 0.3
     },
     "plus": {
         "version": 0,
